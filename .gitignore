@@ -2,7 +2,10 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+*.mid 
+*.mp4
+*.wav
+*.mp3
 # C extensions
 *.so
 
